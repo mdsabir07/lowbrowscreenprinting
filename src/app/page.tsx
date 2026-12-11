@@ -1,8 +1,10 @@
 import Link from "next/link";
+import HeroBanner from "./components/HeroBanner";
 
 export default function HomePage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
+      <HeroBanner />
       <section className="max-w-3xl space-y-5">
         <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-950/60 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-emerald-400">
           <span className="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
