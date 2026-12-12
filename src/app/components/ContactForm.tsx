@@ -57,9 +57,10 @@ export default function ContactForm() {
             <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
                 {/* Section Header */}
                 <div className="mb-14 text-center">
-                    <span className="inline-block rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.2em] text-amber-400">
+                    <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-400">
+                        <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
                         Start a Project
-                    </span>
+                    </div>
                     <h2 className="mt-4 text-3xl font-black uppercase tracking-tight text-white sm:text-5xl">
                         Request a Quote
                     </h2>

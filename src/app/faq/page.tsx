@@ -81,7 +81,7 @@ export default function FaqPage({ backgroundImage }: FaqPageProps) {
                     </Link>
                     <Link
                         href="/about"
-                        className="rounded-md border border-zinc-700 bg-zinc-900/70 px-6 py-3 text-sm font-bold uppercase tracking-wide text-zinc-100 transition hover:border-amber-400/60 hover:text-amber-400"
+                        className="rounded-md animate-pulse border border-zinc-700 bg-zinc-900/70 px-6 py-3 text-sm font-bold uppercase tracking-wide text-zinc-100 transition hover:border-amber-400/60 hover:text-amber-400"
                     >
                         About the Shop
                     </Link>

@@ -45,7 +45,7 @@ export default function Header() {
                         width={290}
                         height={80}
                         priority
-                        className="h-12 w-auto max-w-[190px] object-contain object-left sm:h-14 sm:max-w-none"
+                        className="h-14 lg:min-h-18 w-auto max-w-47.5 object-contain object-left sm:h-14 sm:max-w-none"
                     />
                 </Link>
 
