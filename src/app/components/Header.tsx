@@ -59,7 +59,7 @@ export default function Header() {
                                     key={item.href}
                                     href={item.href}
                                     aria-current={active ? "page" : undefined}
-                                    className={`text-xs font-bold uppercase tracking-widest transition-colors ${active
+                                    className={`text-sm font-bold uppercase tracking-widest transition-colors ${active
                                             ? "text-amber-400"
                                             : "text-zinc-300 hover:text-white"
                                         }`}
@@ -85,7 +85,7 @@ export default function Header() {
                     aria-expanded={menuOpen}
                     aria-controls="mobile-nav-drawer"
                     aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-                    className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-zinc-800 bg-zinc-900/80 text-zinc-100 transition hover:border-amber-400/60 hover:text-amber-400 md:hidden"
+                    className="inline-flex animate-pulse h-10 w-10 items-center justify-center rounded-md border border-zinc-800 bg-zinc-900/80 text-zinc-100 transition hover:border-amber-400/60 hover:text-amber-400 md:hidden"
                 >
                     {menuOpen ? (
                         <svg
