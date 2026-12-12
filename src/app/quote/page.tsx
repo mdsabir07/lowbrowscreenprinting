@@ -13,7 +13,7 @@ interface QuotePageProps {
 
 export default function QuotePage({ backgroundImage }: QuotePageProps) {
     return (
-        <main className="relative min-h-screen scroll-smooth text-zinc-100">
+        <main className="relative min-h-screen scroll-smooth py-14 sm:py-20 text-zinc-100">
             {backgroundImage ? (
                 <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10">
                     <div
